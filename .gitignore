@@ -1,0 +1,47 @@
+# Data and generated predictions
+input/
+artifacts/
+submissions/
+logs/
+csv to npy/
+kaggle_tabpfn_all_oof_artifacts/
+
+*.npy
+*.npz
+*.csv
+*.parquet
+*.pkl
+*.pickle
+*.pth
+*.pt
+*.ckpt
+*.joblib
+
+# Archives and temporary recovery files
+*.zip
+*.7z
+*.tar
+*.gz
+*.bak
+*.bak_*
+recovered_satck/
+recovered_satck_313/
+*:Zone.Identifier
+
+# Python and notebook caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Local environments and editor files
+.venv/
+venv/
+.env
+.env.*
+.idea/
+.vscode/
+.DS_Store
+

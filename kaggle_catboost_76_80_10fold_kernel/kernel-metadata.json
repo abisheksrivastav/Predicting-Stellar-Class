@@ -1,0 +1,15 @@
+{
+  "id": "abisheksrivastav/ps-s6e6-catboost-76-80-10fold",
+  "title": "PS S6E6 CatBoost 76-80 10 Fold",
+  "code_file": "catboost_76_80_10fold.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_sources": [],
+  "competition_sources": [
+    "playground-series-s6e6"
+  ],
+  "kernel_sources": []
+}

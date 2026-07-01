@@ -1,0 +1,15 @@
+{
+  "id": "abisheksrivastav/ps-s6e6-realmlp-48-52-save-all",
+  "title": "PS S6E6 RealMLP 48-52 Save All",
+  "code_file": "realmlp_48_52_save_all.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_sources": [],
+  "competition_sources": [
+    "playground-series-s6e6"
+  ],
+  "kernel_sources": []
+}

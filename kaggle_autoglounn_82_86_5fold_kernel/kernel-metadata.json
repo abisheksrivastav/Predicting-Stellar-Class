@@ -1,0 +1,15 @@
+{
+  "id": "abisheksrivastav/ps-s6e6-autoglounn-82-86-5fold",
+  "title": "PS S6E6 AutoGluon 82-86 5 Fold",
+  "code_file": "autoglounn_82_86_5fold.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": true,
+  "dataset_sources": [],
+  "competition_sources": [
+    "playground-series-s6e6"
+  ],
+  "kernel_sources": []
+}

@@ -1,0 +1,15 @@
+{
+  "id": "abisheksrivastav/ps-s6e6-tabm-strong",
+  "title": "PS S6E6 TabM Strong",
+  "code_file": "tabm_strong.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_internet": false,
+  "dataset_sources": [],
+  "competition_sources": [
+    "playground-series-s6e6"
+  ],
+  "kernel_sources": []
+}
